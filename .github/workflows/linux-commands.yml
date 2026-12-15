@@ -1,0 +1,36 @@
+name: Linux Commands Practice
+
+on:
+  push:
+
+jobs:
+  linux-practice:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check username
+        run: whoami
+
+      - name: Check directory
+        run: pwd
+
+      - name: List files
+        run: ls
+
+      - name: Display date
+        run: date
+
+      - name: Create folder
+        run: mkdir myfolder
+
+      - name: Create file
+        run: touch myfile.txt
+
+      - name: Write content
+        run: echo "Hello Ramya" > myfile.txt
+
+      - name: Read file
+        run: cat myfile.txt
+
+      - name: System information
+        run: uname -a

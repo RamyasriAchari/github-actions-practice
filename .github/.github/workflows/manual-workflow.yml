@@ -1,0 +1,22 @@
+
+name: Manual Workflow Practice
+
+on:
+  workflow_dispatch:
+
+jobs:
+  manual-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome
+        run: echo "Welcome to GitHub Actions"
+
+      - name: Display username
+        run: whoami
+
+      - name: Display date
+        run: date
+
+      - name: Display message
+        run: echo "I am learning DevOps"
